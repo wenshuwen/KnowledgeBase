@@ -1,7 +1,7 @@
 {
- "version": "2026-11-26",
- "updatedAt": "2026-11-26",
- "latest": "2026-11-26",
+ "version": "2026-12-02",
+ "updatedAt": "2026-12-02",
+ "latest": "2026-12-02",
  "days": [
   {
    "date": "2026-09-12",
@@ -564,7 +564,7 @@
   },
   {
    "date": "2026-11-02",
-   "file": "2026-11-02.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -577,7 +577,7 @@
   },
   {
    "date": "2026-11-03",
-   "file": "2026-11-03.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -590,7 +590,7 @@
   },
   {
    "date": "2026-11-04",
-   "file": "2026-11-04.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -603,7 +603,7 @@
   },
   {
    "date": "2026-11-05",
-   "file": "2026-11-05.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -616,7 +616,7 @@
   },
   {
    "date": "2026-11-08",
-   "file": "2026-11-08.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -629,7 +629,7 @@
   },
   {
    "date": "2026-11-09",
-   "file": "2026-11-09.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -642,7 +642,7 @@
   },
   {
    "date": "2026-11-10",
-   "file": "2026-11-10.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -655,7 +655,7 @@
   },
   {
    "date": "2026-11-12",
-   "file": "2026-11-12.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -668,7 +668,7 @@
   },
   {
    "date": "2026-11-14",
-   "file": "2026-11-14.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -681,7 +681,7 @@
   },
   {
    "date": "2026-11-15",
-   "file": "2026-11-15.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -694,7 +694,7 @@
   },
   {
    "date": "2026-11-16",
-   "file": "2026-11-16.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -707,7 +707,7 @@
   },
   {
    "date": "2026-11-17",
-   "file": "2026-11-17.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -720,7 +720,7 @@
   },
   {
    "date": "2026-11-18",
-   "file": "2026-11-18.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -733,7 +733,7 @@
   },
   {
    "date": "2026-11-19",
-   "file": "2026-11-19.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -746,7 +746,7 @@
   },
   {
    "date": "2026-11-20",
-   "file": "2026-11-20.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -759,7 +759,7 @@
   },
   {
    "date": "2026-11-23",
-   "file": "2026-11-23.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -772,7 +772,7 @@
   },
   {
    "date": "2026-11-24",
-   "file": "2026-11-24.json",
+   "file": "2026-11.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -785,7 +785,20 @@
   },
   {
    "date": "2026-11-26",
-   "file": "2026-11-26.json",
+   "file": "2026-11.json",
+   "groupCount": 3,
+   "counts": {
+    "questions": 36,
+    "knowledge": 18,
+    "skills": 15,
+    "pitfalls": 15,
+    "exam": 30,
+    "github": 40
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "file": "2026-12-02.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -797,13 +810,13 @@
    }
   }
  ],
- "dayCount": 61,
+ "dayCount": 62,
  "totalCounts": {
-  "questions": 2235,
-  "knowledge": 1118,
-  "skills": 916,
-  "pitfalls": 917,
-  "exam": 1842,
-  "github": 2440
+  "questions": 2271,
+  "knowledge": 1136,
+  "skills": 931,
+  "pitfalls": 932,
+  "exam": 1872,
+  "github": 2480
  }
 }
