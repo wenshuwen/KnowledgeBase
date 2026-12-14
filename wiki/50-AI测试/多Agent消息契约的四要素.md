@@ -3,8 +3,8 @@ title: 多Agent消息契约的四要素
 type: concept
 domain: AI测试
 created: 2026-11-23
-updated: 2026-11-23
-sources: [raw/interview/2026-11-23.md]
+updated: 2026-12-14
+sources: [raw/interview/2026-11-23.md, raw/interview/2026-12-13.md]
 tags: [ai-testing, interview, checklist, best-practice]
 confidence: high
 status: active
@@ -64,6 +64,7 @@ interview:
 ## 相关
 - [[Agent工具调用测试]]（被测对象是一次调用；本页测调用之间的传递层）
 - [[幂等的两种语义与并发验证]]（幂等键的语义与并发验证在接口侧的完整展开）
+- [[Agent执行轨迹的偏序断言]]（单调序号与状态机约束是轨迹偏序判定的载体）
 - [[Harness工程]]（消息契约属于 Harness 的上下文管理与可观测部分）
 - [[Agent任务成功率的分层口径]]（trace 落库是那页归因的前提，也是本页判据 ① 的前提）
 - [[面试助手题库索引]]

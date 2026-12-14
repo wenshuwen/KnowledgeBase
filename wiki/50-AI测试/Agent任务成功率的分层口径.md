@@ -3,8 +3,8 @@ title: Agent任务成功率的分层口径
 type: concept
 domain: AI测试
 created: 2026-09-21
-updated: 2026-11-23
-sources: [raw/interview/2026-09-21.md, raw/interview/2026-10-07.md, raw/interview/2026-10-25.md, raw/interview/2026-11-23.md]
+updated: 2026-12-14
+sources: [raw/interview/2026-09-21.md, raw/interview/2026-10-07.md, raw/interview/2026-10-25.md, raw/interview/2026-11-23.md, raw/interview/2026-12-13.md]
 tags: [ai-testing, interview, metric, best-practice]
 confidence: high
 status: active
@@ -67,11 +67,13 @@ interview:
 
 - 评测脚本按四层分别出数：任务成功率对外、归因分布对内、效率成本做容量与选型依据；
 - 过程判定接 trace 落库：把实际步骤序列与标准步骤比对，识别「侥幸成功」（结果对但工具用错/参数错/凭记忆作答）并纳入归因分类；
+- 过程正确性升一级判定：步骤「做没做对」之外还要判「顺序对不对」——把业务依赖写成偏序约束、用 trace 校验跳步与乱序，判据见 [[Agent执行轨迹的偏序断言]]；
 - 报告口径固定为「N 次运行中的成功率 + 归因分布 + 成本」，禁止用单次最好成绩汇报；
 - 把「编造的成功」做成独立指标：抽查「未调用任何工具却给出答案」的样本，验证诚实性。
 
 ## 相关
 - [[Agent工具调用测试]]
+- [[Agent执行轨迹的偏序断言]]（过程级正确性的顺序判定口径）
 - [[Harness工程]]
 - [[大模型输出的非确定性与断言分层]]
 - [[多Agent消息契约的四要素]]（trace 落库是两页共同的前提）
