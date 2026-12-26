@@ -1,7 +1,7 @@
 {
- "version": "2026-12-26",
- "updatedAt": "2026-12-26",
- "latest": "2026-12-26",
+ "version": "2026-12-27",
+ "updatedAt": "2026-12-27",
+ "latest": "2026-12-27",
  "days": [
   {
    "date": "2026-09-12",
@@ -899,15 +899,28 @@
     "exam": 30,
     "github": 40
    }
+  },
+  {
+   "date": "2026-12-27",
+   "file": "2026-12-27.json",
+   "groupCount": 3,
+   "counts": {
+    "questions": 36,
+    "knowledge": 18,
+    "skills": 15,
+    "pitfalls": 15,
+    "exam": 30,
+    "github": 40
+   }
   }
  ],
- "dayCount": 69,
+ "dayCount": 70,
  "totalCounts": {
-  "questions": 2523,
-  "knowledge": 1262,
-  "skills": 1036,
-  "pitfalls": 1037,
-  "exam": 2082,
-  "github": 2760
+  "questions": 2559,
+  "knowledge": 1280,
+  "skills": 1051,
+  "pitfalls": 1052,
+  "exam": 2112,
+  "github": 2800
  }
 }
