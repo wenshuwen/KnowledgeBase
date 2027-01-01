@@ -1,7 +1,7 @@
 {
- "version": "2026-12-27",
- "updatedAt": "2026-12-27",
- "latest": "2026-12-27",
+ "version": "2027-01-01",
+ "updatedAt": "2027-01-01",
+ "latest": "2027-01-01",
  "days": [
   {
    "date": "2026-09-12",
@@ -798,7 +798,7 @@
   },
   {
    "date": "2026-12-02",
-   "file": "2026-12-02.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -811,7 +811,7 @@
   },
   {
    "date": "2026-12-06",
-   "file": "2026-12-06.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -824,7 +824,7 @@
   },
   {
    "date": "2026-12-10",
-   "file": "2026-12-10.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -837,7 +837,7 @@
   },
   {
    "date": "2026-12-13",
-   "file": "2026-12-13.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -850,7 +850,7 @@
   },
   {
    "date": "2026-12-14",
-   "file": "2026-12-14.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -863,7 +863,7 @@
   },
   {
    "date": "2026-12-20",
-   "file": "2026-12-20.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -876,7 +876,7 @@
   },
   {
    "date": "2026-12-24",
-   "file": "2026-12-24.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -889,7 +889,7 @@
   },
   {
    "date": "2026-12-26",
-   "file": "2026-12-26.json",
+   "file": "2026-12.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -902,7 +902,20 @@
   },
   {
    "date": "2026-12-27",
-   "file": "2026-12-27.json",
+   "file": "2026-12.json",
+   "groupCount": 3,
+   "counts": {
+    "questions": 36,
+    "knowledge": 18,
+    "skills": 15,
+    "pitfalls": 15,
+    "exam": 30,
+    "github": 40
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "file": "2027-01-01.json",
    "groupCount": 3,
    "counts": {
     "questions": 36,
@@ -914,13 +927,13 @@
    }
   }
  ],
- "dayCount": 70,
+ "dayCount": 71,
  "totalCounts": {
-  "questions": 2559,
-  "knowledge": 1280,
-  "skills": 1051,
-  "pitfalls": 1052,
-  "exam": 2112,
-  "github": 2800
+  "questions": 2595,
+  "knowledge": 1298,
+  "skills": 1066,
+  "pitfalls": 1067,
+  "exam": 2142,
+  "github": 2840
  }
 }
